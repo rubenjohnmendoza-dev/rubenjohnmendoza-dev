@@ -23,7 +23,7 @@ An LLM agent that sorts job posts into shortlist, review and reject, with quotes
 - On 28 real public posts: 86% decision accuracy, against 61% for fixed rules, with 0 critical errors
 - 67% shortlist precision, below my 90% target, with [every wrong decision listed](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027/blob/main/projects/agentic-workflow/results/agent-eval-results.md)
 - Code checks every quote, caps retries and spending, and falls back to fixed rules
-- About 1.4 seconds (median) per post, and an estimated 3 cents per 100 posts
+- About 1.4 seconds (median) per post, and an estimated $0.019 for the full run of 70 posts
 
 The real posts were labelled inside the project with a [written rubric](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027/blob/main/evals/datasets/public-job-posts/README.md), not by an outside panel.
 
