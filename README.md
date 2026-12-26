@@ -15,7 +15,7 @@ A remote MCP server on Cloudflare Workers, built with TypeScript, OAuth and a D1
 - The approval tool needs a one-time token that only a person can get, on a web page with its own sign-in
 - An audit log that shows if anyone edits it or deletes its newest events
 - 226 automated tests, and a script that breaks 59 controls one at a time. A test catches each one
-- The live demo needs an access code, which you can ask me for. The full flow with the code has passed locally, but hasn't been repeated on the live site
+- The live demo needs an access code, which you can ask me for. The full flow has passed on the live site, run by a script that plays both users
 - [Case study](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027/blob/main/case-studies/02-gatekeeper-mcp.md) and [postmortem](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027/blob/main/case-studies/02-gatekeeper-mcp-postmortem.md), including its limits
 
 ### [Job Post Tracker: a custom MCP server](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027/tree/main/projects/mcp-server)
