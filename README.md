@@ -6,7 +6,17 @@ I'm looking for remote roles in 2027: AI Automation Engineer, MCP Engineer, Agen
 
 ## Featured projects
 
-Both projects are in my [AI Portfolio 2027](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027), with 160 automated tests between them.
+All of these are part of my [AI Portfolio 2027](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027).
+
+### [Gatekeeper MCP: AI proposes, a person approves](https://github.com/rubenjohnmendoza-dev/gatekeeper-mcp)
+
+A remote MCP server on Cloudflare Workers, built with TypeScript, OAuth and a D1 database. An assistant can propose a fix, but it can't approve one. All data is invented.
+
+- The approval tool needs a one-time token that only a person can get, on a web page with its own sign-in
+- An audit log that shows if anyone edits it or deletes its newest events
+- 226 automated tests, and a script that breaks 59 controls one at a time. A test catches each one
+- The live demo needs an access code, which you can ask me for. The full flow with the code has passed locally, but hasn't been repeated on the live site
+- [Case study](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027/blob/main/case-studies/02-gatekeeper-mcp.md) and [postmortem](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027/blob/main/case-studies/02-gatekeeper-mcp-postmortem.md), including its limits
 
 ### [Job Post Tracker: a custom MCP server](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027/tree/main/projects/mcp-server)
 
@@ -27,7 +37,7 @@ An LLM agent that sorts job posts into shortlist, review and reject, with quotes
 
 The real posts were labelled inside the project with a [written rubric](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027/blob/main/evals/datasets/public-job-posts/README.md), not by an outside panel.
 
-See both projects run in the [CLI demo](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027/blob/main/demos/cli-demo-output.md).
+See the Job Post Tracker and the Job Triage Agent run in the [CLI demo](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027/blob/main/demos/cli-demo-output.md).
 
 Time saved for the Job Post Tracker is modeled from text length, not timed with a stopwatch.
 
@@ -45,8 +55,8 @@ How I scanned, reviewed and limited third-party AI tools before using them.
 
 - **AI and automation:** Model Context Protocol (MCP), LLM agents, Claude, DeepSeek API, Claude Code, evals
 - **Languages:** Python, TypeScript, SQL
-- **Infrastructure:** Cloudflare Workers, edge computing
-- **Tools:** uv, pytest, Git, GitHub
+- **Infrastructure:** Cloudflare Workers, D1, KV, Durable Objects, edge computing
+- **Tools:** uv, pytest, Vitest, Git, GitHub
 
 ## Contact
 
