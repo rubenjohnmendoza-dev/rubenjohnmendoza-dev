@@ -14,9 +14,20 @@ A remote MCP server on Cloudflare Workers, built with TypeScript, OAuth and a D1
 
 - The approval tool needs a one-time token that only a person can get, on a web page with its own sign-in
 - An audit log that shows if anyone edits it or deletes its newest events
-- 226 automated tests, and a script that breaks 59 controls one at a time. A test catches each one
+- 285 automated tests, and a script that breaks 85 controls one at a time. A test catches each one
+- An AI agent tested on it: 90% on 10 held-out tasks, against 40% for keyword rules. All data is invented
 - The live demo needs an access code, which you can ask me for. The full flow has passed on the live site, run by a script that plays both users
 - [Case study](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027/blob/main/case-studies/02-gatekeeper-mcp.md) and [postmortem](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027/blob/main/case-studies/02-gatekeeper-mcp-postmortem.md), including its limits
+
+### [Chronicle v2: one refund, not two](https://github.com/rubenjohnmendoza-dev/chronicle)
+
+An MCP proxy that stops an AI agent from repeating a side effect when it plans again. Built with TypeScript and SQLite.
+
+- With DeepSeek as the agent on invented tickets: a duplicate refund in 0 of 30 runs, against 8 of 30 without it
+- The cost: it held back a refund that was needed in 6 of 30 runs
+- A public census of 150 MCP repositories: 2.1% of 680 write tools in a random sample accept an idempotency key
+- 69 automated tests, and a script that breaks 67 safeguards one at a time. A test catches each one
+- [Case study](https://github.com/rubenjohnmendoza-dev/chronicle/blob/main/case-studies/04-chronicle-intent-bound-effects.md), including what it can't do
 
 ### [Job Post Tracker: a custom MCP server](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027/tree/main/projects/mcp-server)
 
