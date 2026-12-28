@@ -29,6 +29,16 @@ An MCP proxy that stops an AI agent from repeating a side effect when it plans a
 - 69 automated tests, and a script that breaks 67 safeguards one at a time. A test catches each one
 - [Case study](https://github.com/rubenjohnmendoza-dev/chronicle/blob/main/case-studies/04-chronicle-intent-bound-effects.md), including what it can't do
 
+### [Exogenous-Safe MCP Orchestration: when undo isn't enough](https://github.com/rubenjohnmendoza-dev/exogenous-mcp)
+
+A checker, repair and mediator for AI agents that work across several MCP servers. Built with TypeScript and TLA+. It is a research prototype with invented data.
+
+- On 30 held-out workflows with injected faults: 28 without harm, against 2 for naive retry and 25 for good guards without the plan repair
+- 23 write tools of official MCP servers, measured: none accepts an idempotency key, and a late repeat changed the state for all 23
+- The TLC model checker found no error in the design, with 24,102,510 distinct states in the largest run. These are bounded checks, not proofs
+- 94 automated tests, and scripts that break the code in 105 places, one at a time. A test catches each one
+- [Case study](https://github.com/rubenjohnmendoza-dev/exogenous-mcp/blob/main/case-studies/05-exogenous-safe-mcp.md), including where it still fails
+
 ### [Job Post Tracker: a custom MCP server](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027/tree/main/projects/mcp-server)
 
 Claude sends it a job post and gets back six fields as structured JSON. Tested on 20 invented posts.
