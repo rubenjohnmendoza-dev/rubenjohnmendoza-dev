@@ -8,6 +8,16 @@ I'm looking for remote roles in 2027: AI Automation Engineer, MCP Engineer, Agen
 
 All of these are part of my [AI Portfolio 2027](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027).
 
+### [Agent Ops Workbench: see the risk, then approve](https://github.com/rubenjohnmendoza-dev/agent-ops-workbench)
+
+A live web console for an invented freight desk. An agent suggests a fix, and a different person approves it. Built with TypeScript, Cloudflare Workers and a D1 database. It joins the three projects below in one product.
+
+- The approver sees the steps in a checked order, the point of no return and every warning. If no order is safe, nobody can approve it
+- 50 of 50 attempts by a scripted agent to get around the approval were blocked. So were 2 of 30 harmless cases
+- 97 automated tests, and a script that breaks 69 controls one at a time. A test catches each one
+- [Live demo](https://agent-ops-workbench.rubenmendoza.workers.dev), with simulated runs and an access code that you can ask me for. No real person has tested it yet
+- [Architecture](https://github.com/rubenjohnmendoza-dev/agent-ops-workbench/blob/main/docs/architecture.md), [threat model](https://github.com/rubenjohnmendoza-dev/agent-ops-workbench/blob/main/docs/threat-model.md) and [postmortem](https://github.com/rubenjohnmendoza-dev/agent-ops-workbench/blob/main/docs/postmortem.md)
+
 ### [Gatekeeper MCP: AI proposes, a person approves](https://github.com/rubenjohnmendoza-dev/gatekeeper-mcp)
 
 A remote MCP server on Cloudflare Workers, built with TypeScript, OAuth and a D1 database. An assistant can propose a fix, but it can't approve one. All data is invented.
