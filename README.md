@@ -8,9 +8,19 @@ I'm looking for remote roles in 2027: AI Automation Engineer, MCP Engineer, Agen
 
 All of these are part of my [AI Portfolio 2027](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027).
 
+### [Incident Room: you are on call for the AI agents](https://github.com/rubenjohnmendoza-dev/incident-room)
+
+A playable incident simulator. [Play it here](https://incident-room.rubenmendoza.workers.dev), free and without an account. Built with TypeScript and Cloudflare Workers.
+
+- Eight invented incidents, such as a double charge, a budget that escapes and a prompt injection. You find the cause and choose a response
+- An engine computes every outcome. No result is written by hand, and there is no language model in it
+- Each incident links to the exact line in one of the projects below: a counterexample, a measurement or a known limit
+- 104 automated tests, and a script that puts in 74 faults one at a time. A test catches each one
+- It is a simulation, not real incident data, and no player has tested it yet. [Postmortem](https://github.com/rubenjohnmendoza-dev/incident-room/blob/main/docs/postmortem.md)
+
 ### [Agent Ops Workbench: see the risk, then approve](https://github.com/rubenjohnmendoza-dev/agent-ops-workbench)
 
-A live web console for an invented freight desk. An agent suggests a fix, and a different person approves it. Built with TypeScript, Cloudflare Workers and a D1 database. It joins the three projects below in one product.
+A live web console for an invented freight desk. An agent suggests a fix, and a different person approves it. Built with TypeScript, Cloudflare Workers and a D1 database. It joins Gatekeeper, Chronicle and Exogenous-Safe MCP in one product.
 
 - The approver sees the steps in a checked order, the point of no return and every warning. If no order is safe, nobody can approve it
 - 50 of 50 attempts by a scripted agent to get around the approval were blocked. So were 2 of 30 harmless cases
