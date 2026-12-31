@@ -86,6 +86,10 @@ Time saved for the Job Post Tracker is modeled from text length, not timed with 
 
 How I scanned, reviewed and limited third-party AI tools before using them.
 
+## Writing
+
+- [0 of 23 official MCP write tools accept an idempotency key: a probe, a model checker, and what I got wrong](https://rubenjohnmendoza-dev.github.io/essays/01-probing-mcp-write-tools/)
+
 ## How I work
 
 - **Security first:** third-party code is scanned and reviewed before I install it.
