@@ -28,6 +28,15 @@ A live web console for an invented freight desk. An agent suggests a fix, and a 
 - [Live demo](https://agent-ops-workbench.rubenmendoza.workers.dev), with simulated runs and an access code that you can ask me for. No real person has tested it yet
 - [Architecture](https://github.com/rubenjohnmendoza-dev/agent-ops-workbench/blob/main/docs/architecture.md), [threat model](https://github.com/rubenjohnmendoza-dev/agent-ops-workbench/blob/main/docs/threat-model.md) and [postmortem](https://github.com/rubenjohnmendoza-dev/agent-ops-workbench/blob/main/docs/postmortem.md)
 
+### [Client Engagement Package: an approval layer for AI agents](https://github.com/rubenjohnmendoza-dev/fde-engagement)
+
+What I would hand a client when deploying the Workbench. The client, Northwind Freight, is fictional. [Read it as a web page](https://rubenjohnmendoza-dev.github.io/fde-engagement/).
+
+- Discovery brief, solution brief, business case, rollout plan, runbook and evaluation report
+- Every measured number links to a public repository at a fixed commit
+- The business case is a model, not a customer result: −$139 a month in the conservative scenario, $915 expected and $3,395 at high volume, before the cost of connecting real systems
+- It says what isn't built: the Workbench has Gatekeeper's controls inside, and doesn't call Gatekeeper as a service
+
 ### [Gatekeeper MCP: AI proposes, a person approves](https://github.com/rubenjohnmendoza-dev/gatekeeper-mcp)
 
 A remote MCP server on Cloudflare Workers, built with TypeScript, OAuth and a D1 database. An assistant can propose a fix, but it can't approve one. All data is invented.
