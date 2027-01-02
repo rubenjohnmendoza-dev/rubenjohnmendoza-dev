@@ -1,6 +1,6 @@
 # Hi, I'm Ruben
 
-I'm a systems and infrastructure engineer moving into AI automation. My background covers edge computing, Cloudflare Workers, TypeScript, Python and SQL. I now build MCP servers and LLM agents, and I test them before I trust them.
+I'm a Sales Support Assistant, and I build AI and MCP projects on the side. They are personal projects in TypeScript and Python, with human approval, audit logs and evals. I test them before I trust them.
 
 I'm looking for remote roles in 2027: AI Automation Engineer, MCP Engineer, Agentic Workflow Engineer or Forward-Deployed AI Engineer.
 
@@ -68,6 +68,12 @@ A checker, repair and mediator for AI agents that work across several MCP server
 - 94 automated tests, and scripts that break the code in 105 places, one at a time. A test catches each one
 - [Case study](https://github.com/rubenjohnmendoza-dev/exogenous-mcp/blob/main/case-studies/05-exogenous-safe-mcp.md), including where it still fails
 
+### [Camunda approval demo: a scripted local test](https://github.com/rubenjohnmendoza-dev/camunda-agent-governance-demo)
+
+A small process on Camunda 8 Run, with invented data. An agent proposes a fix, a human approval task controls it and the decision is recorded.
+
+- It is a scripted local demo, not production work. A script plays the agent, and a script also made the approvals
+
 ### [Job Post Tracker: a custom MCP server](https://github.com/rubenjohnmendoza-dev/AI-Portfolio-2027/tree/main/projects/mcp-server)
 
 Claude sends it a job post and gets back six fields as structured JSON. Tested on 20 invented posts.
@@ -98,6 +104,7 @@ How I scanned, reviewed and limited third-party AI tools before using them.
 ## Writing
 
 - [0 of 23 official MCP write tools accept an idempotency key: a probe, a model checker, and what I got wrong](https://rubenjohnmendoza-dev.github.io/essays/01-probing-mcp-write-tools/)
+- [Issue #6065](https://github.com/modelcontextprotocol/servers/issues/6065): a race that I reported in the official MCP Git server. It is open
 
 ## How I work
 
